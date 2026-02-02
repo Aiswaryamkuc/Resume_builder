@@ -1,0 +1,180 @@
+/* Resume Preview Styles */
+.resume-container {
+    background: white;
+    width: 210mm;
+    min-height: 297mm;
+    margin: 40px auto;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+    padding: 0;
+    display: flex;
+}
+
+.left-column {
+    width: 35%;
+    background-color: var(--primary-color);
+    color: white;
+    padding: 30px 20px;
+    text-align: left;
+}
+
+.right-column {
+    width: 65%;
+    padding: 30px;
+    background-color: white;
+}
+
+/* Left Column Styles */
+.profile-img-placeholder {
+    width: 150px;
+    height: 150px;
+    background-color: #ecf0f1;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-color);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.contact-info h3,
+.skills-section h3 {
+    border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    margin-top: 30px;
+    color: var(--accent-color);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+}
+
+.skills-list li {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 5px 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* Right Column Styles */
+.header-section {
+    margin-bottom: 40px;
+}
+
+.header-section h1 {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.header-section h2 {
+    font-size: 1.2rem;
+    color: var(--accent-color);
+    font-weight: normal;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--border-color);
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+    text-transform: uppercase;
+}
+
+.history-item {
+    margin-bottom: 20px;
+}
+
+.history-item h4 {
+    font-size: 1.1rem;
+    color: var(--secondary-color);
+    margin-bottom: 2px;
+}
+
+.history-item .subtitle {
+    font-weight: bold;
+    color: #555;
+    font-size: 0.95rem;
+    margin-bottom: 5px;
+}
+
+.history-item .date {
+    font-style: italic;
+    color: #777;
+    font-size: 0.9rem;
+    margin-bottom: 10px;
+}
+
+.history-item ul {
+    list-style-type: disc;
+    margin-left: 20px;
+    font-size: 0.95rem;
+}
+
+/* Action Buttons (Hide on Print) */
+.action-buttons {
+    text-align: center;
+    margin: 40px 0;
+    padding-bottom: 40px;
+}
+
+/* Print Styles */
+@media print {
+    body {
+        margin: 0;
+        background: white;
+    }
+
+    .container {
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+        border: none;
+    }
+
+    header,
+    nav,
+    .action-buttons,
+    footer {
+        display: none !important;
+    }
+
+    .resume-container {
+        width: 100%;
+        margin: 0;
+        box-shadow: none;
+        height: auto;
+        min-height: auto;
+        display: flex;
+        /* Ensure flex layout is kept */
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    .left-column {
+        background-color: var(--primary-color) !important;
+        -webkit-print-color-adjust: exact;
+    }
+
+    /* Ensure no page breaks inside items if possible */
+    .history-item,
+    .contact-info,
+    .skills-list {
+        page-break-inside: avoid;
+    }
+}

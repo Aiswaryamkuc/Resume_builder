@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Education & Skills - Online Resume Builder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Education & Skills</h1>
+            <p>Step 2: Your academic background and capabilities</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="personal.html">Personal Details</a></li>
+                <li><a href="education.html" class="active">Education & Skills</a></li>
+                <li><a href="experience.html">Experience & Projects</a></li>
+                <li><a href="resume.html">Resume Layout</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <form action="experience.html">
+                <!-- Education Section -->
+                <h3>Education Details</h3>
+                <hr style="margin: 10px 0 20px 0; border: 0; border-top: 1px solid #ddd;">
+
+                <div class="form-group">
+                    <label for="degree">Highest Degree:</label>
+                    <input type="text" id="degree" name="degree"
+                        placeholder="e.g. Bachelor of Science in Computer Science">
+                </div>
+
+                <div class="form-group">
+                    <label for="institution">Institution / University:</label>
+                    <input type="text" id="institution" name="institution" placeholder="e.g. Stanford University">
+                </div>
+
+                <div class="form-group">
+                    <label for="year">Year of Passing:</label>
+                    <input type="text" id="year" name="year" placeholder="e.g. 2024">
+                </div>
+
+                <!-- Skills Section -->
+                <h3 style="margin-top: 30px;">Key Skills</h3>
+                <hr style="margin: 10px 0 20px 0; border: 0; border-top: 1px solid #ddd;">
+
+                <div class="form-group">
+                    <label for="skills">List your skills (comma separated):</label>
+                    <textarea id="skills" name="skills"
+                        placeholder="e.g. HTML, CSS, JavaScript, Python, Communication..."></textarea>
+                </div>
+
+                <div class="btn-container">
+                    <button type="submit" class="btn btn-next">Next: Experience &rarr;</button>
+                </div>
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Online Resume Builder Project</p>
+        </footer>
+    </div>
+
+</body>
+
+</html>

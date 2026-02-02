@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Preview - Online Resume Builder</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/resume.css">
+</head>
+
+<body>
+
+    <!-- Main Navigation (Hidden on Print) -->
+    <div class="container" style="min-height: auto; margin-bottom: 0; padding-bottom: 0;">
+        <header>
+            <h1>Resume Preview</h1>
+        </header>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="personal.html">Personal Details</a></li>
+                <li><a href="education.html">Education & Skills</a></li>
+                <li><a href="experience.html">Experience & Projects</a></li>
+                <li><a href="resume.html" class="active">Resume Layout</a></li>
+            </ul>
+        </nav>
+        <div style="text-align:center; margin: 20px 0; color: #777; font-style: italic;">
+            <p>Note: This is a sample layout demonstrating how your resume would look.</p>
+        </div>
+    </div>
+
+    <!-- Resume Section -->
+    <div class="resume-container">
+
+        <!-- Left Column (Contact & Skills) -->
+        <div class="left-column">
+            <div class="profile-img-placeholder">
+                Photo
+            </div>
+
+            <div class="contact-info">
+                <h3>Contact</h3>
+                <p><strong>Phone:</strong><br>+1 234 567 8900</p>
+                <p><strong>Email:</strong><br>john.doe@example.com</p>
+                <p><strong>Address:</strong><br>123 Main Street,<br>New York, NY 10001</p>
+                <p><strong>LinkedIn:</strong><br>linkedin.com/in/johndoe</p>
+            </div>
+
+            <div class="skills-section">
+                <h3>Skills</h3>
+                <ul class="skills-list">
+                    <li>HTML5 & CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Responsive Design</li>
+                    <li>Communication</li>
+                    <li>Project Management</li>
+                    <li>Git & Version Control</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Right Column (Experience & Education) -->
+        <div class="right-column">
+            <div class="header-section">
+                <h1>John Doe</h1>
+                <h2>Frontend Developer</h2>
+            </div>
+
+            <div class="main-content">
+                <h3 class="section-title">Profile</h3>
+                <p style="margin-bottom: 20px;">
+                    Motivated and detail-oriented Frontend Developer with a passion for building user-friendly web
+                    applications. Eager to apply skills in HTML, CSS, and modern web technologies to solve real-world
+                    problems.
+                </p>
+
+                <h3 class="section-title">Work Experience</h3>
+
+                <div class="history-item">
+                    <h4>Web Developer Intern</h4>
+                    <div class="subtitle">Tech Solutions Inc.</div>
+                    <div class="date">Jan 2023 - Present</div>
+                    <ul>
+                        <li>Developed responsive websites using HTML and CSS.</li>
+                        <li>Collaborated with the design team to improve UI/UX.</li>
+                        <li>Assisted in debugging and fixing frontend issues.</li>
+                    </ul>
+                </div>
+
+                <div class="history-item">
+                    <h4>Freelance Web Designer</h4>
+                    <div class="subtitle">Self-Employed</div>
+                    <div class="date">Jun 2022 - Dec 2022</div>
+                    <ul>
+                        <li>Created custom landing pages for local businesses.</li>
+                        <li>Optimized websites for speed and SEO.</li>
+                    </ul>
+                </div>
+
+                <h3 class="section-title">Education</h3>
+
+                <div class="history-item">
+                    <h4>Bachelor of Science in Computer Science</h4>
+                    <div class="subtitle">University of Technology</div>
+                    <div class="date">Graduated: 2024</div>
+                </div>
+
+                <h3 class="section-title">Projects</h3>
+
+                <div class="history-item">
+                    <h4>Online Resume Builder</h4>
+                    <ul>
+                        <li>Built a static resume builder using pure HTML and CSS.</li>
+                        <li>Implemented print-friendly styling for PDF generation.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Print Button (Hidden on Print) -->
+    <div class="container"
+        style="min-height: auto; margin-top: 0; padding-top: 0; box-shadow: none; background: transparent;">
+        <div class="action-buttons">
+            <button onclick="window.print()" class="btn">Print / Save as PDF</button>
+        </div>
+    </div>
+
+</body>
+
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experience - Online Resume Builder</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Experience & Projects</h1>
+            <p>Step 3: Show your professional journey</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="personal.html">Personal Details</a></li>
+                <li><a href="education.html">Education & Skills</a></li>
+                <li><a href="experience.html" class="active">Experience & Projects</a></li>
+                <li><a href="resume.html">Resume Layout</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <form action="resume.html">
+                <!-- Experience Section -->
+                <h3>Work Experience</h3>
+                <hr style="margin: 10px 0 20px 0; border: 0; border-top: 1px solid #ddd;">
+
+                <div class="form-group">
+                    <label for="job-title">Job Title:</label>
+                    <input type="text" id="job-title" name="job-title" placeholder="e.g. Software Engineer Intern">
+                </div>
+
+                <div class="form-group">
+                    <label for="company">Company Name:</label>
+                    <input type="text" id="company" name="company" placeholder="e.g. Tech Solutions Inc.">
+                </div>
+
+                <div class="form-group">
+                    <label for="duration">Duration:</label>
+                    <input type="text" id="duration" name="duration" placeholder="e.g. Jan 2023 - Dec 2023">
+                </div>
+                <div class="form-group">
+                    <label for="job-desc">Description:</label>
+                    <textarea id="job-desc" name="job-desc"
+                        placeholder="e.g. Worked on frontend development..."></textarea>
+                </div>
+
+                <!-- Projects Section -->
+                <h3 style="margin-top: 30px;">Projects</h3>
+                <hr style="margin: 10px 0 20px 0; border: 0; border-top: 1px solid #ddd;">
+
+                <div class="form-group">
+                    <label for="project-name">Project Name:</label>
+                    <input type="text" id="project-name" name="project-name" placeholder="e.g. Online Resume Builder">
+                </div>
+
+                <div class="form-group">
+                    <label for="project-desc">Project Description:</label>
+                    <textarea id="project-desc" name="project-desc"
+                        placeholder="e.g. A web application to create resumes using HTML/CSS..."></textarea>
+                </div>
+
+                <div class="btn-container">
+                    <button type="submit" class="btn btn-next">Generate Resume &rarr;</button>
+                </div>
+            </form>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 Online Resume Builder Project</p>
+        </footer>
+    </div>
+
+</body>
+
+</html>
